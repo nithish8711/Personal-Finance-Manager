@@ -1,10 +1,10 @@
-package com.oceanberg.oceanberg;
+package com.personal_finance_app.personal_finance_app;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class OceanbergApplicationTests {
+class PersonalFinanceAppApplicationTest {
 
 	@Test
 	void contextLoads() {
