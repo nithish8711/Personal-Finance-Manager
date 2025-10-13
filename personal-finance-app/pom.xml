@@ -8,10 +8,10 @@
 		<version>3.5.5</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.oceanberg</groupId>
-	<artifactId>oceanberg</artifactId>
+	<groupId>com.personal_finance_app</groupId>
+	<artifactId>personal_finance_app</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>oceanberg</name>
+	<name>personal-finance-app</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
